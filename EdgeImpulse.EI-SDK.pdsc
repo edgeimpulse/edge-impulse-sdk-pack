@@ -5,10 +5,13 @@
 	<name>EI-SDK</name>
 	<license>LICENSE.3-clause-bsd-clear</license>
 	<description>Edge Impulse SDK</description>
-	<url>https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.8/</url>
+	<url>https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.9/</url>
 	<supportContact>hello@edgeimpulse.com</supportContact>
 	<repository type="git">https://github.com/edgeimpulse/edge-impulse-sdk-pack.git</repository>
 	<releases>
+		<release version="1.98.9" tag="v1.98.9" date="2026-12-04" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.9/EdgeImpulse.EI-SDK.1.98.9.pack">
+      		EI-SDK
+    	</release>
 		<release version="1.98.8" tag="v1.98.8" date="2026-12-03" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.8/EdgeImpulse.EI-SDK.1.98.8.pack">
       		EI-SDK
     	</release>
@@ -99,9 +102,6 @@
 		<release version="1.95.21" tag="v1.95.21" date="2026-10-07" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.95.21/EdgeImpulse.EI-SDK.1.95.21.pack">
       		EI-SDK
     	</release>
-		<release version="1.95.20" tag="v1.95.20" date="2026-10-06" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.95.20/EdgeImpulse.EI-SDK.1.95.20.pack">
-      		EI-SDK
-    	</release>
 	</releases>
 	<keywords>
 		<keyword>EdgeImpulse</keyword>
@@ -140,7 +140,7 @@
     </packages>
     </requirements>
 	<components>
-		<component Cclass="EdgeImpulse" Cgroup="SDK" Cversion="1.98.8">
+		<component Cclass="EdgeImpulse" Cgroup="SDK" Cversion="1.98.9">
 			<description>Edge Impulse SDK</description>
 				<!-- short component description -->
 				<files>
@@ -331,6 +331,7 @@
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_alloc.h"/>
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_dsp_handle.h"/>
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_flatten.h"/>
+					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_out.h"/>
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_profiler.h"/>
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_utils.h"/>
 					<file category="header" name="edgeimpulse/edge-impulse-sdk/dsp/ei_vector.h"/>
