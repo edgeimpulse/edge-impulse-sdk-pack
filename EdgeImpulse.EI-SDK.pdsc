@@ -5,10 +5,13 @@
 	<name>EI-SDK</name>
 	<license>LICENSE.3-clause-bsd-clear</license>
 	<description>Edge Impulse SDK</description>
-	<url>https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.24/</url>
+	<url>https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.25/</url>
 	<supportContact>hello@edgeimpulse.com</supportContact>
 	<repository type="git">https://github.com/edgeimpulse/edge-impulse-sdk-pack.git</repository>
 	<releases>
+		<release version="1.98.25" tag="v1.98.25" date="2026-12-23" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.25/EdgeImpulse.EI-SDK.1.98.25.pack">
+      		EI-SDK
+    	</release>
 		<release version="1.98.24" tag="v1.98.24" date="2026-12-22" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.98.24/EdgeImpulse.EI-SDK.1.98.24.pack">
       		EI-SDK
     	</release>
@@ -99,9 +102,6 @@
 		<release version="1.97.3" tag="v1.97.3" date="2026-11-03" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.97.3/EdgeImpulse.EI-SDK.1.97.3.pack">
       		EI-SDK
     	</release>
-		<release version="1.97.2" tag="v1.97.2" date="2026-11-02" url="https://github.com/edgeimpulse/edge-impulse-sdk-pack/releases/download/v1.97.2/EdgeImpulse.EI-SDK.1.97.2.pack">
-      		EI-SDK
-    	</release>
 	</releases>
 	<keywords>
 		<keyword>EdgeImpulse</keyword>
@@ -140,7 +140,7 @@
     </packages>
     </requirements>
 	<components>
-		<component Cclass="EdgeImpulse" Cgroup="SDK" Cversion="1.98.24">
+		<component Cclass="EdgeImpulse" Cgroup="SDK" Cversion="1.98.25">
 			<description>Edge Impulse SDK</description>
 				<!-- short component description -->
 				<files>
